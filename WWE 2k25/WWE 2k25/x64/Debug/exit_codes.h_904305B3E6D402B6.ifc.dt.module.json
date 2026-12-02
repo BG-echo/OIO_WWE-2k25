@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\exit_codes.obj",
+            "outputs": [
+                "x64\\Debug\\exit_codes.h_904305B3E6D402B6.ifc.dt.module.json",
+                "x64\\Debug\\exit_codes.h_904305B3E6D402B6.ifc.dt.d.json",
+                "x64\\Debug\\exit_codes.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\arnbg\\OneDrive\\Documents\\C++\\OIO_WWE_2k25\\WWE 2k25\\WWE 2k25\\exit_codes.h",
+                    "source-path": "c:\\users\\arnbg\\onedrive\\documents\\c++\\oio_wwe_2k25\\wwe 2k25\\wwe 2k25\\exit_codes.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

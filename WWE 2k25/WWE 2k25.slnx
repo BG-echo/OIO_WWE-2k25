@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="WWE 2k25/WWE 2k25.vcxproj" />
+  <Project Path="WWE 2k25/WWE 2k25.vcxproj" Id="e74b56e3-0b2d-4afd-bcbf-09fac08a83c7" />
 </Solution>

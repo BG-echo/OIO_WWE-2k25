@@ -1,0 +1,5 @@
+enum ExitCodes
+{
+	WINDOW_NOT_FOUND = 1,
+	HOOK_CREATION_FAILED
+};
