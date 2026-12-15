@@ -1,14 +1,3 @@
-{
-    "version": 1,
-    "revision": 0,
-    "rules": [
-        {
-            "primary-output": "x64\\Debug\\exit_codes.obj",
-            "outputs": [
-                "x64\\Debug\\exit_codes.cpp.obj.dt.module.json",
-                "x64\\Debug\\exit_codes.cpp.obj.dt.d.json"
-            ],
-            "requires": []
-        }
-    ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d0b23908a742f146eaf737f122808b2aa4de3059ed72bec135a2b5657491a294
+size 345

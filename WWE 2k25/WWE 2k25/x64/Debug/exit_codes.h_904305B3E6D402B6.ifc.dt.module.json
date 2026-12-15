@@ -1,22 +1,3 @@
-{
-    "version": 1,
-    "revision": 0,
-    "rules": [
-        {
-            "primary-output": "x64\\Debug\\exit_codes.obj",
-            "outputs": [
-                "x64\\Debug\\exit_codes.h_904305B3E6D402B6.ifc.dt.module.json",
-                "x64\\Debug\\exit_codes.h_904305B3E6D402B6.ifc.dt.d.json",
-                "x64\\Debug\\exit_codes.h.ifc"
-            ],
-            "provides": [
-                {
-                    "logical-name": "C:\\Users\\arnbg\\OneDrive\\Documents\\C++\\OIO_WWE_2k25\\WWE 2k25\\WWE 2k25\\exit_codes.h",
-                    "source-path": "c:\\users\\arnbg\\onedrive\\documents\\c++\\oio_wwe_2k25\\wwe 2k25\\wwe 2k25\\exit_codes.h",
-                    "lookup-method": "absolute"
-                }
-            ],
-            "requires": []
-        }
-    ]
-}
+version https://git-lfs.github.com/spec/v1
+oid sha256:d8781d495bfcd2f495d7bf4c1a9d4b1f7767689f3d179a7af261722e9d7e52cc
+size 815
