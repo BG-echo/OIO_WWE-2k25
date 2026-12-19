@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SuperFLY/SuperFLY.vcxproj" Id="b90f1973-a83b-48c9-86f1-9daf3817d2d8" />
+</Solution>
