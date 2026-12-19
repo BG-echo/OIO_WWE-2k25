@@ -4,4 +4,10 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="SuperFLY/SuperFLY.vcxproj" Id="b90f1973-a83b-48c9-86f1-9daf3817d2d8" />
+  <Project Path="ViGEmClient/src/ViGEmClient.vcxproj" Id="7db06674-1f4f-464b-8e1c-172e9587f9dc">
+    <BuildType Solution="Debug|x64" Project="Debug_LIB" />
+    <BuildType Solution="Debug|x86" Project="Debug_DLL" />
+    <BuildType Solution="Release|x64" Project="Release_DLL" />
+    <BuildType Solution="Release|x86" Project="Release_LIB" />
+  </Project>
 </Solution>
