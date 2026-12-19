@@ -1,3 +1,6 @@
 [submodule "SuperFLY/ViGEmClient"]
 	path = SuperFLY/ViGEmClient
 	url = https://github.com/nefarius/ViGEmClient.git
+[submodule "SuperFLY/wil"]
+	path = SuperFLY/wil
+	url = https://github.com/microsoft/wil.git
